@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Wireless Headphones",
+    "price": 1999,
+    "image": "https://m.media-amazon.com/images/I/517lSvEVVsL.jpg"
+  },
+  {
+    "title": "Smart Watch",
+    "price": 2999,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS_3RNvO97Q3S2vEfnZh52piXRpW87exvncGaw3G9GAiJ8IZL84LMsCUA2quooQLTX6dsFOkw6177gMHhX58UZAZaDpDNOrMoAUHezN_CIxNP175kQYvyHa"
+  },
+  {
+    "title": "Bluetooth Speaker",
+    "price": 1499,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQpVNBD2JTeLBqdD9YKRmYNtBORXTOJHbJhDJiAix0EuX8-F5JylhuSlpY_GfNXFbQ-64tRys7eoMZOPITKaRwjCfwMQxW8QA"
+  },
+  {
+    "title": "Gaming Mouse",
+    "price": 999,
+    "image": "https://m.media-amazon.com/images/I/61rsqNfYbVL._SX679_.jpg"
+  }
+]
